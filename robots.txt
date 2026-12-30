@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magickidzunicorn.github.io/small-space-desk-guide/sitemap.xml
